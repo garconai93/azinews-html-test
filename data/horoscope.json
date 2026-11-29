@@ -1,30 +1,6 @@
 {
- "date": "2026-11-28",
+ "date": "2026-11-29",
  "items": [
-  {
-   "sign": "Vărsător",
-   "msg": "Comunitate și prietenie"
-  },
-  {
-   "sign": "Taur",
-   "msg": "Armonie în familie"
-  },
-  {
-   "sign": "Gemeni",
-   "msg": "Zi dinamică și interesantă"
-  },
-  {
-   "sign": "Scorpion",
-   "msg": "Transformări pozitive"
-  },
-  {
-   "sign": "Balanță",
-   "msg": "Justiție și fair-play"
-  },
-  {
-   "sign": "Leu",
-   "msg": "Leadership natural"
-  },
   {
    "sign": "Săgetător",
    "msg": "Libertate personală"
@@ -34,20 +10,44 @@
    "msg": "Creativitate artistică"
   },
   {
-   "sign": "Capricorn",
-   "msg": "Obiective clare"
+   "sign": "Fecioară",
+   "msg": "Atenție la detalii"
+  },
+  {
+   "sign": "Gemeni",
+   "msg": "Inspirație creativă"
   },
   {
    "sign": "Rac",
-   "msg": "Emoții profunde"
-  },
-  {
-   "sign": "Fecioară",
-   "msg": "Analiză profundă"
+   "msg": "Protecție și siguranță"
   },
   {
    "sign": "Berbec",
    "msg": "Oportunități profesionale"
+  },
+  {
+   "sign": "Capricorn",
+   "msg": "Responsabilitate și disciplină"
+  },
+  {
+   "sign": "Taur",
+   "msg": "Zi de relaxare și reflecție"
+  },
+  {
+   "sign": "Leu",
+   "msg": "Creativitate debordantă"
+  },
+  {
+   "sign": "Balanță",
+   "msg": "Frumusețe și artă"
+  },
+  {
+   "sign": "Vărsător",
+   "msg": "Viitor luminos"
+  },
+  {
+   "sign": "Scorpion",
+   "msg": "Putere și determinare"
   }
  ]
 }
