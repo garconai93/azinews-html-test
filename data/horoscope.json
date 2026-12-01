@@ -1,53 +1,53 @@
 {
- "date": "2026-11-30",
+ "date": "2026-12-01",
  "items": [
+  {
+   "sign": "Balanță",
+   "msg": "Relații armonioase"
+  },
+  {
+   "sign": "Săgetător",
+   "msg": "Călătorii benefice"
+  },
+  {
+   "sign": "Berbec",
+   "msg": "Succes în proiectele personale"
+  },
+  {
+   "sign": "Gemeni",
+   "msg": "Flexibilitate și adaptabilitate"
+  },
   {
    "sign": "Taur",
    "msg": "Stabilitate financiară"
   },
   {
-   "sign": "Leu",
-   "msg": "Atenție din partea celorlalți"
-  },
-  {
-   "sign": "Balanță",
-   "msg": "Justiție și fair-play"
-  },
-  {
    "sign": "Fecioară",
-   "msg": "Analiză profundă"
+   "msg": "Atenție la detalii"
+  },
+  {
+   "sign": "Rac",
+   "msg": "Emoții profunde"
   },
   {
    "sign": "Pești",
-   "msg": "Lume interioară bogată"
+   "msg": "Compasiune profundă"
   },
   {
-   "sign": "Scorpion",
-   "msg": "Putere și determinare"
-  },
-  {
-   "sign": "Berbec",
-   "msg": "Energie maximă, profită de ea"
-  },
-  {
-   "sign": "Vărsător",
-   "msg": "Schimbări benefice"
-  },
-  {
-   "sign": "Gemeni",
-   "msg": "Noi cunoștințe valoroase"
-  },
-  {
-   "sign": "Săgetător",
-   "msg": "Libertate personală"
+   "sign": "Leu",
+   "msg": "Succes în afaceri"
   },
   {
    "sign": "Capricorn",
    "msg": "Responsabilitate și disciplină"
   },
   {
-   "sign": "Rac",
-   "msg": "Intuiție puternică"
+   "sign": "Vărsător",
+   "msg": "Gândire unică"
+  },
+  {
+   "sign": "Scorpion",
+   "msg": "Mister și charisma"
   }
  ]
 }
