@@ -1,53 +1,53 @@
 {
- "date": "2026-12-01",
+ "date": "2026-12-02",
  "items": [
   {
-   "sign": "Balanță",
-   "msg": "Relații armonioase"
+   "sign": "Gemeni",
+   "msg": "Inspirație creativă"
+  },
+  {
+   "sign": "Rac",
+   "msg": "Protecție și siguranță"
+  },
+  {
+   "sign": "Pești",
+   "msg": "Lume interioară bogată"
   },
   {
    "sign": "Săgetător",
-   "msg": "Călătorii benefice"
-  },
-  {
-   "sign": "Berbec",
-   "msg": "Succes în proiectele personale"
-  },
-  {
-   "sign": "Gemeni",
-   "msg": "Flexibilitate și adaptabilitate"
-  },
-  {
-   "sign": "Taur",
-   "msg": "Stabilitate financiară"
+   "msg": "Aventură și explorare"
   },
   {
    "sign": "Fecioară",
    "msg": "Atenție la detalii"
   },
   {
-   "sign": "Rac",
-   "msg": "Emoții profunde"
+   "sign": "Taur",
+   "msg": "Conexiuni emoționale puternice"
   },
   {
-   "sign": "Pești",
-   "msg": "Compasiune profundă"
+   "sign": "Scorpion",
+   "msg": "Intensitate emoțională"
   },
   {
    "sign": "Leu",
    "msg": "Succes în afaceri"
   },
   {
-   "sign": "Capricorn",
-   "msg": "Responsabilitate și disciplină"
-  },
-  {
    "sign": "Vărsător",
-   "msg": "Gândire unică"
+   "msg": "Inovație și originalitate"
   },
   {
-   "sign": "Scorpion",
-   "msg": "Mister și charisma"
+   "sign": "Berbec",
+   "msg": "Energie maximă, profită de ea"
+  },
+  {
+   "sign": "Capricorn",
+   "msg": "Țintește sus"
+  },
+  {
+   "sign": "Balanță",
+   "msg": "Frumusețe și artă"
   }
  ]
 }
