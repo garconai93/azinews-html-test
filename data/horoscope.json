@@ -1,53 +1,53 @@
 {
- "date": "2026-12-02",
+ "date": "2026-12-03",
  "items": [
   {
-   "sign": "Gemeni",
-   "msg": "Inspirație creativă"
-  },
-  {
-   "sign": "Rac",
-   "msg": "Protecție și siguranță"
-  },
-  {
-   "sign": "Pești",
-   "msg": "Lume interioară bogată"
-  },
-  {
    "sign": "Săgetător",
-   "msg": "Aventură și explorare"
-  },
-  {
-   "sign": "Fecioară",
-   "msg": "Atenție la detalii"
-  },
-  {
-   "sign": "Taur",
-   "msg": "Conexiuni emoționale puternice"
-  },
-  {
-   "sign": "Scorpion",
-   "msg": "Intensitate emoțională"
+   "msg": "Filozofie de viață"
   },
   {
    "sign": "Leu",
    "msg": "Succes în afaceri"
   },
   {
-   "sign": "Vărsător",
-   "msg": "Inovație și originalitate"
+   "sign": "Capricorn",
+   "msg": "Responsabilitate și disciplină"
+  },
+  {
+   "sign": "Rac",
+   "msg": "Intuiție puternică"
+  },
+  {
+   "sign": "Fecioară",
+   "msg": "Organizare impecabilă"
+  },
+  {
+   "sign": "Taur",
+   "msg": "Progrese în carieră"
+  },
+  {
+   "sign": "Scorpion",
+   "msg": "Descoperiri importante"
+  },
+  {
+   "sign": "Pești",
+   "msg": "Creativitate artistică"
   },
   {
    "sign": "Berbec",
    "msg": "Energie maximă, profită de ea"
   },
   {
-   "sign": "Capricorn",
-   "msg": "Țintește sus"
+   "sign": "Balanță",
+   "msg": "Justiție și fair-play"
   },
   {
-   "sign": "Balanță",
-   "msg": "Frumusețe și artă"
+   "sign": "Gemeni",
+   "msg": "Noi cunoștințe valoroase"
+  },
+  {
+   "sign": "Vărsător",
+   "msg": "Viitor luminos"
   }
  ]
 }
