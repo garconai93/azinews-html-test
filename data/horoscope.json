@@ -1,53 +1,53 @@
 {
- "date": "2026-12-03",
+ "date": "2026-12-04",
  "items": [
   {
+   "sign": "Vărsător",
+   "msg": "Viitor luminos"
+  },
+  {
+   "sign": "Balanță",
+   "msg": "Echilibru în toate"
+  },
+  {
    "sign": "Săgetător",
-   "msg": "Filozofie de viață"
-  },
-  {
-   "sign": "Leu",
-   "msg": "Succes în afaceri"
-  },
-  {
-   "sign": "Capricorn",
-   "msg": "Responsabilitate și disciplină"
-  },
-  {
-   "sign": "Rac",
-   "msg": "Intuiție puternică"
+   "msg": "Optimism exploziv"
   },
   {
    "sign": "Fecioară",
    "msg": "Organizare impecabilă"
   },
   {
-   "sign": "Taur",
-   "msg": "Progrese în carieră"
+   "sign": "Pești",
+   "msg": "Compasiune profundă"
   },
   {
    "sign": "Scorpion",
    "msg": "Descoperiri importante"
   },
   {
-   "sign": "Pești",
-   "msg": "Creativitate artistică"
+   "sign": "Gemeni",
+   "msg": "Zi dinamică și interesantă"
+  },
+  {
+   "sign": "Capricorn",
+   "msg": "Obiective clare"
+  },
+  {
+   "sign": "Rac",
+   "msg": "Emoții profunde"
+  },
+  {
+   "sign": "Taur",
+   "msg": "Progrese în carieră"
   },
   {
    "sign": "Berbec",
-   "msg": "Energie maximă, profită de ea"
+   "msg": "Oportunități profesionale"
   },
   {
-   "sign": "Balanță",
-   "msg": "Justiție și fair-play"
-  },
-  {
-   "sign": "Gemeni",
-   "msg": "Noi cunoștințe valoroase"
-  },
-  {
-   "sign": "Vărsător",
-   "msg": "Viitor luminos"
+   "sign": "Leu",
+   "msg": "Strălucești în orice situație"
   }
  ]
 }
