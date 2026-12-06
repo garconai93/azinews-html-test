@@ -1,53 +1,53 @@
 {
- "date": "2026-12-05",
+ "date": "2026-12-06",
  "items": [
   {
-   "sign": "Săgetător",
-   "msg": "Aventură și explorare"
-  },
-  {
-   "sign": "Vărsător",
-   "msg": "Gândire unică"
-  },
-  {
-   "sign": "Pești",
-   "msg": "Visatori romantici"
-  },
-  {
-   "sign": "Taur",
-   "msg": "Progrese în carieră"
-  },
-  {
-   "sign": "Rac",
-   "msg": "Sentimente reciproce"
+   "sign": "Fecioară",
+   "msg": "Atenție la detalii"
   },
   {
    "sign": "Leu",
-   "msg": "Strălucești în orice situație"
+   "msg": "Creativitate debordantă"
   },
   {
    "sign": "Capricorn",
-   "msg": "Obiective clare"
+   "msg": "Disciplină de fier"
   },
   {
-   "sign": "Balanță",
-   "msg": "Justiție și fair-play"
-  },
-  {
-   "sign": "Fecioară",
-   "msg": "Analiză profundă"
-  },
-  {
-   "sign": "Gemeni",
-   "msg": "Flexibilitate și adaptabilitate"
+   "sign": "Berbec",
+   "msg": "Oportunități profesionale"
   },
   {
    "sign": "Scorpion",
    "msg": "Putere și determinare"
   },
   {
-   "sign": "Berbec",
-   "msg": "Energie maximă, profită de ea"
+   "sign": "Balanță",
+   "msg": "Relații armonioase"
+  },
+  {
+   "sign": "Gemeni",
+   "msg": "Inspirație creativă"
+  },
+  {
+   "sign": "Taur",
+   "msg": "Progrese în carieră"
+  },
+  {
+   "sign": "Vărsător",
+   "msg": "Viitor luminos"
+  },
+  {
+   "sign": "Săgetător",
+   "msg": "Aventură și explorare"
+  },
+  {
+   "sign": "Pești",
+   "msg": "Intuiție spirituală"
+  },
+  {
+   "sign": "Rac",
+   "msg": "Emoții profunde"
   }
  ]
 }
