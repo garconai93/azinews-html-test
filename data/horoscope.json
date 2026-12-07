@@ -1,53 +1,53 @@
 {
- "date": "2026-12-07",
+ "date": "2026-12-08",
  "items": [
   {
-   "sign": "Balanță",
-   "msg": "Justiție și fair-play"
+   "sign": "Vărsător",
+   "msg": "Comunitate și prietenie"
+  },
+  {
+   "sign": "Rac",
+   "msg": "Sentimente reciproce"
   },
   {
    "sign": "Pești",
-   "msg": "Compasiune profundă"
-  },
-  {
-   "sign": "Gemeni",
-   "msg": "Flexibilitate și adaptabilitate"
-  },
-  {
-   "sign": "Berbec",
-   "msg": "Zi perfectă pentru inițiative noi"
+   "msg": "Creativitate artistică"
   },
   {
    "sign": "Săgetător",
    "msg": "Optimism exploziv"
   },
   {
-   "sign": "Rac",
-   "msg": "Emoții profunde"
-  },
-  {
-   "sign": "Fecioară",
-   "msg": "Analiză profundă"
-  },
-  {
    "sign": "Taur",
-   "msg": "Armonie în familie"
+   "msg": "Conexiuni emoționale puternice"
   },
   {
-   "sign": "Vărsător",
-   "msg": "Inovație și originalitate"
+   "sign": "Gemeni",
+   "msg": "Noi cunoștințe valoroase"
   },
   {
    "sign": "Scorpion",
-   "msg": "Transformări pozitive"
+   "msg": "Descoperiri importante"
+  },
+  {
+   "sign": "Fecioară",
+   "msg": "Sănătate și bunăstare"
+  },
+  {
+   "sign": "Leu",
+   "msg": "Atenție din partea celorlalți"
   },
   {
    "sign": "Capricorn",
    "msg": "Țintește sus"
   },
   {
-   "sign": "Leu",
-   "msg": "Leadership natural"
+   "sign": "Balanță",
+   "msg": "Frumusețe și artă"
+  },
+  {
+   "sign": "Berbec",
+   "msg": "Oportunități profesionale"
   }
  ]
 }
