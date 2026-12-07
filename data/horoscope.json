@@ -1,53 +1,53 @@
 {
- "date": "2026-12-06",
+ "date": "2026-12-07",
  "items": [
   {
-   "sign": "Fecioară",
-   "msg": "Atenție la detalii"
-  },
-  {
-   "sign": "Leu",
-   "msg": "Creativitate debordantă"
-  },
-  {
-   "sign": "Capricorn",
-   "msg": "Disciplină de fier"
-  },
-  {
-   "sign": "Berbec",
-   "msg": "Oportunități profesionale"
-  },
-  {
-   "sign": "Scorpion",
-   "msg": "Putere și determinare"
-  },
-  {
    "sign": "Balanță",
-   "msg": "Relații armonioase"
-  },
-  {
-   "sign": "Gemeni",
-   "msg": "Inspirație creativă"
-  },
-  {
-   "sign": "Taur",
-   "msg": "Progrese în carieră"
-  },
-  {
-   "sign": "Vărsător",
-   "msg": "Viitor luminos"
-  },
-  {
-   "sign": "Săgetător",
-   "msg": "Aventură și explorare"
+   "msg": "Justiție și fair-play"
   },
   {
    "sign": "Pești",
-   "msg": "Intuiție spirituală"
+   "msg": "Compasiune profundă"
+  },
+  {
+   "sign": "Gemeni",
+   "msg": "Flexibilitate și adaptabilitate"
+  },
+  {
+   "sign": "Berbec",
+   "msg": "Zi perfectă pentru inițiative noi"
+  },
+  {
+   "sign": "Săgetător",
+   "msg": "Optimism exploziv"
   },
   {
    "sign": "Rac",
    "msg": "Emoții profunde"
+  },
+  {
+   "sign": "Fecioară",
+   "msg": "Analiză profundă"
+  },
+  {
+   "sign": "Taur",
+   "msg": "Armonie în familie"
+  },
+  {
+   "sign": "Vărsător",
+   "msg": "Inovație și originalitate"
+  },
+  {
+   "sign": "Scorpion",
+   "msg": "Transformări pozitive"
+  },
+  {
+   "sign": "Capricorn",
+   "msg": "Țintește sus"
+  },
+  {
+   "sign": "Leu",
+   "msg": "Leadership natural"
   }
  ]
 }
