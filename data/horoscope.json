@@ -1,53 +1,53 @@
 {
- "date": "2026-12-08",
+ "date": "2026-12-09",
  "items": [
+  {
+   "sign": "Scorpion",
+   "msg": "Descoperiri importante"
+  },
+  {
+   "sign": "Capricorn",
+   "msg": "Responsabilitate și disciplină"
+  },
+  {
+   "sign": "Berbec",
+   "msg": "Energie maximă, profită de ea"
+  },
+  {
+   "sign": "Gemeni",
+   "msg": "Inspirație creativă"
+  },
   {
    "sign": "Vărsător",
    "msg": "Comunitate și prietenie"
   },
   {
-   "sign": "Rac",
-   "msg": "Sentimente reciproce"
-  },
-  {
-   "sign": "Pești",
-   "msg": "Creativitate artistică"
-  },
-  {
-   "sign": "Săgetător",
-   "msg": "Optimism exploziv"
-  },
-  {
    "sign": "Taur",
-   "msg": "Conexiuni emoționale puternice"
-  },
-  {
-   "sign": "Gemeni",
-   "msg": "Noi cunoștințe valoroase"
-  },
-  {
-   "sign": "Scorpion",
-   "msg": "Descoperiri importante"
+   "msg": "Armonie în familie"
   },
   {
    "sign": "Fecioară",
    "msg": "Sănătate și bunăstare"
   },
   {
-   "sign": "Leu",
-   "msg": "Atenție din partea celorlalți"
-  },
-  {
-   "sign": "Capricorn",
-   "msg": "Țintește sus"
-  },
-  {
    "sign": "Balanță",
-   "msg": "Frumusețe și artă"
+   "msg": "Relații armonioase"
   },
   {
-   "sign": "Berbec",
-   "msg": "Oportunități profesionale"
+   "sign": "Pești",
+   "msg": "Visatori romantici"
+  },
+  {
+   "sign": "Rac",
+   "msg": "Protecție și siguranță"
+  },
+  {
+   "sign": "Leu",
+   "msg": "Succes în afaceri"
+  },
+  {
+   "sign": "Săgetător",
+   "msg": "Aventură și explorare"
   }
  ]
 }
