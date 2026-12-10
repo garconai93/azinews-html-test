@@ -1,53 +1,53 @@
 {
- "date": "2026-12-09",
+ "date": "2026-12-10",
  "items": [
   {
-   "sign": "Scorpion",
-   "msg": "Descoperiri importante"
-  },
-  {
-   "sign": "Capricorn",
-   "msg": "Responsabilitate și disciplină"
-  },
-  {
-   "sign": "Berbec",
-   "msg": "Energie maximă, profită de ea"
-  },
-  {
-   "sign": "Gemeni",
-   "msg": "Inspirație creativă"
-  },
-  {
-   "sign": "Vărsător",
-   "msg": "Comunitate și prietenie"
+   "sign": "Pești",
+   "msg": "Creativitate artistică"
   },
   {
    "sign": "Taur",
-   "msg": "Armonie în familie"
+   "msg": "Zi de relaxare și reflecție"
   },
   {
-   "sign": "Fecioară",
-   "msg": "Sănătate și bunăstare"
-  },
-  {
-   "sign": "Balanță",
-   "msg": "Relații armonioase"
-  },
-  {
-   "sign": "Pești",
-   "msg": "Visatori romantici"
-  },
-  {
-   "sign": "Rac",
-   "msg": "Protecție și siguranță"
-  },
-  {
-   "sign": "Leu",
-   "msg": "Succes în afaceri"
+   "sign": "Scorpion",
+   "msg": "Mister și charisma"
   },
   {
    "sign": "Săgetător",
-   "msg": "Aventură și explorare"
+   "msg": "Filozofie de viață"
+  },
+  {
+   "sign": "Capricorn",
+   "msg": "Succes garantat"
+  },
+  {
+   "sign": "Berbec",
+   "msg": "Zi perfectă pentru inițiative noi"
+  },
+  {
+   "sign": "Leu",
+   "msg": "Atenție din partea celorlalți"
+  },
+  {
+   "sign": "Rac",
+   "msg": "Emoții profunde"
+  },
+  {
+   "sign": "Balanță",
+   "msg": "Frumusețe și artă"
+  },
+  {
+   "sign": "Vărsător",
+   "msg": "Viitor luminos"
+  },
+  {
+   "sign": "Gemeni",
+   "msg": "Zi dinamică și interesantă"
+  },
+  {
+   "sign": "Fecioară",
+   "msg": "Atenție la detalii"
   }
  ]
 }
