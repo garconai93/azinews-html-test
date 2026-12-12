@@ -1,9 +1,25 @@
 {
- "date": "2026-12-11",
+ "date": "2026-12-12",
  "items": [
   {
-   "sign": "Balanță",
-   "msg": "Relații armonioase"
+   "sign": "Berbec",
+   "msg": "Momente favorabile în relații"
+  },
+  {
+   "sign": "Scorpion",
+   "msg": "Intensitate emoțională"
+  },
+  {
+   "sign": "Rac",
+   "msg": "Sentimente reciproce"
+  },
+  {
+   "sign": "Taur",
+   "msg": "Stabilitate financiară"
+  },
+  {
+   "sign": "Săgetător",
+   "msg": "Optimism exploziv"
   },
   {
    "sign": "Vărsător",
@@ -18,36 +34,20 @@
    "msg": "Flexibilitate și adaptabilitate"
   },
   {
+   "sign": "Balanță",
+   "msg": "Echilibru în toate"
+  },
+  {
    "sign": "Capricorn",
-   "msg": "Responsabilitate și disciplină"
-  },
-  {
-   "sign": "Scorpion",
-   "msg": "Transformări pozitive"
-  },
-  {
-   "sign": "Rac",
-   "msg": "Emoții profunde"
-  },
-  {
-   "sign": "Berbec",
-   "msg": "Succes în proiectele personale"
-  },
-  {
-   "sign": "Săgetător",
-   "msg": "Libertate personală"
+   "msg": "Obiective clare"
   },
   {
    "sign": "Pești",
-   "msg": "Creativitate artistică"
-  },
-  {
-   "sign": "Taur",
-   "msg": "Zi de relaxare și reflecție"
+   "msg": "Visatori romantici"
   },
   {
    "sign": "Leu",
-   "msg": "Creativitate debordantă"
+   "msg": "Leadership natural"
   }
  ]
 }
