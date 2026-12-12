@@ -1,53 +1,53 @@
 {
- "date": "2026-12-12",
+ "date": "2026-12-13",
  "items": [
-  {
-   "sign": "Berbec",
-   "msg": "Momente favorabile în relații"
-  },
   {
    "sign": "Scorpion",
    "msg": "Intensitate emoțională"
   },
   {
-   "sign": "Rac",
-   "msg": "Sentimente reciproce"
+   "sign": "Balanță",
+   "msg": "Diplomație excelentă"
+  },
+  {
+   "sign": "Gemeni",
+   "msg": "Zi dinamică și interesantă"
+  },
+  {
+   "sign": "Berbec",
+   "msg": "Energie maximă, profită de ea"
   },
   {
    "sign": "Taur",
-   "msg": "Stabilitate financiară"
-  },
-  {
-   "sign": "Săgetător",
-   "msg": "Optimism exploziv"
-  },
-  {
-   "sign": "Vărsător",
-   "msg": "Schimbări benefice"
+   "msg": "Conexiuni emoționale puternice"
   },
   {
    "sign": "Fecioară",
    "msg": "Analiză profundă"
   },
   {
-   "sign": "Gemeni",
-   "msg": "Flexibilitate și adaptabilitate"
-  },
-  {
-   "sign": "Balanță",
-   "msg": "Echilibru în toate"
-  },
-  {
    "sign": "Capricorn",
-   "msg": "Obiective clare"
+   "msg": "Succes garantat"
   },
   {
-   "sign": "Pești",
-   "msg": "Visatori romantici"
+   "sign": "Rac",
+   "msg": "Timp prețios cu familia"
   },
   {
    "sign": "Leu",
-   "msg": "Leadership natural"
+   "msg": "Atenție din partea celorlalți"
+  },
+  {
+   "sign": "Vărsător",
+   "msg": "Schimbări benefice"
+  },
+  {
+   "sign": "Pești",
+   "msg": "Compasiune profundă"
+  },
+  {
+   "sign": "Săgetător",
+   "msg": "Libertate personală"
   }
  ]
 }
