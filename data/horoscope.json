@@ -1,53 +1,53 @@
 {
- "date": "2026-12-14",
+ "date": "2026-12-15",
  "items": [
   {
-   "sign": "Vărsător",
-   "msg": "Viitor luminos"
+   "sign": "Leu",
+   "msg": "Strălucești în orice situație"
   },
   {
    "sign": "Fecioară",
-   "msg": "Sănătate și bunăstare"
-  },
-  {
-   "sign": "Pești",
-   "msg": "Intuiție spirituală"
-  },
-  {
-   "sign": "Rac",
-   "msg": "Emoții profunde"
+   "msg": "Atenție la detalii"
   },
   {
    "sign": "Săgetător",
-   "msg": "Filozofie de viață"
-  },
-  {
-   "sign": "Capricorn",
-   "msg": "Succes garantat"
-  },
-  {
-   "sign": "Taur",
-   "msg": "Stabilitate financiară"
+   "msg": "Călătorii benefice"
   },
   {
    "sign": "Balanță",
-   "msg": "Relații armonioase"
-  },
-  {
-   "sign": "Gemeni",
-   "msg": "Inspirație creativă"
-  },
-  {
-   "sign": "Leu",
-   "msg": "Leadership natural"
+   "msg": "Frumusețe și artă"
   },
   {
    "sign": "Berbec",
    "msg": "Oportunități profesionale"
   },
   {
+   "sign": "Vărsător",
+   "msg": "Inovație și originalitate"
+  },
+  {
+   "sign": "Taur",
+   "msg": "Zi de relaxare și reflecție"
+  },
+  {
+   "sign": "Pești",
+   "msg": "Visatori romantici"
+  },
+  {
+   "sign": "Rac",
+   "msg": "Protecție și siguranță"
+  },
+  {
+   "sign": "Gemeni",
+   "msg": "Flexibilitate și adaptabilitate"
+  },
+  {
+   "sign": "Capricorn",
+   "msg": "Responsabilitate și disciplină"
+  },
+  {
    "sign": "Scorpion",
-   "msg": "Putere și determinare"
+   "msg": "Transformări pozitive"
   }
  ]
 }
