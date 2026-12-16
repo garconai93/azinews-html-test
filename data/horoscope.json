@@ -1,53 +1,53 @@
 {
- "date": "2026-12-15",
+ "date": "2026-12-16",
  "items": [
-  {
-   "sign": "Leu",
-   "msg": "Strălucești în orice situație"
-  },
-  {
-   "sign": "Fecioară",
-   "msg": "Atenție la detalii"
-  },
-  {
-   "sign": "Săgetător",
-   "msg": "Călătorii benefice"
-  },
-  {
-   "sign": "Balanță",
-   "msg": "Frumusețe și artă"
-  },
-  {
-   "sign": "Berbec",
-   "msg": "Oportunități profesionale"
-  },
-  {
-   "sign": "Vărsător",
-   "msg": "Inovație și originalitate"
-  },
   {
    "sign": "Taur",
    "msg": "Zi de relaxare și reflecție"
   },
   {
-   "sign": "Pești",
-   "msg": "Visatori romantici"
+   "sign": "Leu",
+   "msg": "Creativitate debordantă"
   },
   {
    "sign": "Rac",
    "msg": "Protecție și siguranță"
   },
   {
-   "sign": "Gemeni",
-   "msg": "Flexibilitate și adaptabilitate"
+   "sign": "Capricorn",
+   "msg": "Succes garantat"
   },
   {
-   "sign": "Capricorn",
-   "msg": "Responsabilitate și disciplină"
+   "sign": "Vărsător",
+   "msg": "Inovație și originalitate"
+  },
+  {
+   "sign": "Fecioară",
+   "msg": "Atenție la detalii"
+  },
+  {
+   "sign": "Berbec",
+   "msg": "Momente favorabile în relații"
+  },
+  {
+   "sign": "Balanță",
+   "msg": "Frumusețe și artă"
+  },
+  {
+   "sign": "Săgetător",
+   "msg": "Libertate personală"
+  },
+  {
+   "sign": "Pești",
+   "msg": "Creativitate artistică"
   },
   {
    "sign": "Scorpion",
    "msg": "Transformări pozitive"
+  },
+  {
+   "sign": "Gemeni",
+   "msg": "Inspirație creativă"
   }
  ]
 }
