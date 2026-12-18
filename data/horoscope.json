@@ -1,53 +1,53 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-19",
  "items": [
   {
-   "sign": "Rac",
-   "msg": "Protecție și siguranță"
-  },
-  {
-   "sign": "Berbec",
-   "msg": "Oportunități profesionale"
-  },
-  {
-   "sign": "Pești",
-   "msg": "Creativitate artistică"
-  },
-  {
-   "sign": "Capricorn",
-   "msg": "Obiective clare"
-  },
-  {
-   "sign": "Taur",
-   "msg": "Conexiuni emoționale puternice"
-  },
-  {
-   "sign": "Leu",
-   "msg": "Leadership natural"
-  },
-  {
-   "sign": "Gemeni",
-   "msg": "Flexibilitate și adaptabilitate"
-  },
-  {
    "sign": "Scorpion",
-   "msg": "Putere și determinare"
+   "msg": "Descoperiri importante"
+  },
+  {
+   "sign": "Săgetător",
+   "msg": "Aventură și explorare"
   },
   {
    "sign": "Vărsător",
    "msg": "Gândire unică"
   },
   {
+   "sign": "Gemeni",
+   "msg": "Inspirație creativă"
+  },
+  {
+   "sign": "Taur",
+   "msg": "Progrese în carieră"
+  },
+  {
    "sign": "Balanță",
-   "msg": "Justiție și fair-play"
+   "msg": "Diplomație excelentă"
   },
   {
    "sign": "Fecioară",
-   "msg": "Analiză profundă"
+   "msg": "Sănătate și bunăstare"
   },
   {
-   "sign": "Săgetător",
-   "msg": "Libertate personală"
+   "sign": "Rac",
+   "msg": "Intuiție puternică"
+  },
+  {
+   "sign": "Pești",
+   "msg": "Visatori romantici"
+  },
+  {
+   "sign": "Leu",
+   "msg": "Leadership natural"
+  },
+  {
+   "sign": "Capricorn",
+   "msg": "Succes garantat"
+  },
+  {
+   "sign": "Berbec",
+   "msg": "Zi perfectă pentru inițiative noi"
   }
  ]
 }
