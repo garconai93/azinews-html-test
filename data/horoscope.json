@@ -1,53 +1,53 @@
 {
- "date": "2026-12-17",
+ "date": "2026-12-18",
  "items": [
-  {
-   "sign": "Capricorn",
-   "msg": "Țintește sus"
-  },
   {
    "sign": "Rac",
    "msg": "Protecție și siguranță"
   },
   {
-   "sign": "Fecioară",
-   "msg": "Perfecțiune în lucruri"
+   "sign": "Berbec",
+   "msg": "Oportunități profesionale"
+  },
+  {
+   "sign": "Pești",
+   "msg": "Creativitate artistică"
+  },
+  {
+   "sign": "Capricorn",
+   "msg": "Obiective clare"
   },
   {
    "sign": "Taur",
-   "msg": "Stabilitate financiară"
-  },
-  {
-   "sign": "Berbec",
-   "msg": "Energie maximă, profită de ea"
-  },
-  {
-   "sign": "Balanță",
-   "msg": "Justiție și fair-play"
+   "msg": "Conexiuni emoționale puternice"
   },
   {
    "sign": "Leu",
    "msg": "Leadership natural"
   },
   {
-   "sign": "Vărsător",
-   "msg": "Viitor luminos"
-  },
-  {
    "sign": "Gemeni",
-   "msg": "Zi dinamică și interesantă"
+   "msg": "Flexibilitate și adaptabilitate"
   },
   {
    "sign": "Scorpion",
-   "msg": "Transformări pozitive"
+   "msg": "Putere și determinare"
+  },
+  {
+   "sign": "Vărsător",
+   "msg": "Gândire unică"
+  },
+  {
+   "sign": "Balanță",
+   "msg": "Justiție și fair-play"
+  },
+  {
+   "sign": "Fecioară",
+   "msg": "Analiză profundă"
   },
   {
    "sign": "Săgetător",
-   "msg": "Călătorii benefice"
-  },
-  {
-   "sign": "Pești",
-   "msg": "Compasiune profundă"
+   "msg": "Libertate personală"
   }
  ]
 }
