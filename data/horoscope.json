@@ -1,53 +1,53 @@
 {
- "date": "2026-12-19",
+ "date": "2026-12-20",
  "items": [
   {
-   "sign": "Scorpion",
-   "msg": "Descoperiri importante"
+   "sign": "Vărsător",
+   "msg": "Inovație și originalitate"
   },
   {
    "sign": "Săgetător",
-   "msg": "Aventură și explorare"
-  },
-  {
-   "sign": "Vărsător",
-   "msg": "Gândire unică"
-  },
-  {
-   "sign": "Gemeni",
-   "msg": "Inspirație creativă"
-  },
-  {
-   "sign": "Taur",
-   "msg": "Progrese în carieră"
-  },
-  {
-   "sign": "Balanță",
-   "msg": "Diplomație excelentă"
-  },
-  {
-   "sign": "Fecioară",
-   "msg": "Sănătate și bunăstare"
-  },
-  {
-   "sign": "Rac",
-   "msg": "Intuiție puternică"
+   "msg": "Optimism exploziv"
   },
   {
    "sign": "Pești",
    "msg": "Visatori romantici"
   },
   {
-   "sign": "Leu",
-   "msg": "Leadership natural"
+   "sign": "Gemeni",
+   "msg": "Noi cunoștințe valoroase"
   },
   {
-   "sign": "Capricorn",
-   "msg": "Succes garantat"
+   "sign": "Balanță",
+   "msg": "Diplomație excelentă"
   },
   {
    "sign": "Berbec",
    "msg": "Zi perfectă pentru inițiative noi"
+  },
+  {
+   "sign": "Leu",
+   "msg": "Atenție din partea celorlalți"
+  },
+  {
+   "sign": "Capricorn",
+   "msg": "Țintește sus"
+  },
+  {
+   "sign": "Rac",
+   "msg": "Protecție și siguranță"
+  },
+  {
+   "sign": "Fecioară",
+   "msg": "Perfecțiune în lucruri"
+  },
+  {
+   "sign": "Scorpion",
+   "msg": "Putere și determinare"
+  },
+  {
+   "sign": "Taur",
+   "msg": "Zi de relaxare și reflecție"
   }
  ]
 }
