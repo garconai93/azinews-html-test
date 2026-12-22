@@ -1,25 +1,41 @@
 {
- "date": "2026-12-22",
+ "date": "2026-12-23",
  "items": [
   {
-   "sign": "Leu",
-   "msg": "Creativitate debordantă"
+   "sign": "Balanță",
+   "msg": "Frumusețe și artă"
   },
   {
-   "sign": "Pești",
-   "msg": "Compasiune profundă"
+   "sign": "Vărsător",
+   "msg": "Viitor luminos"
+  },
+  {
+   "sign": "Fecioară",
+   "msg": "Sănătate și bunăstare"
   },
   {
    "sign": "Taur",
-   "msg": "Armonie în familie"
+   "msg": "Zi de relaxare și reflecție"
+  },
+  {
+   "sign": "Rac",
+   "msg": "Emoții profunde"
   },
   {
    "sign": "Gemeni",
-   "msg": "Zi dinamică și interesantă"
+   "msg": "Noi cunoștințe valoroase"
   },
   {
    "sign": "Capricorn",
-   "msg": "Obiective clare"
+   "msg": "Succes garantat"
+  },
+  {
+   "sign": "Leu",
+   "msg": "Strălucești în orice situație"
+  },
+  {
+   "sign": "Săgetător",
+   "msg": "Optimism exploziv"
   },
   {
    "sign": "Berbec",
@@ -30,24 +46,8 @@
    "msg": "Intensitate emoțională"
   },
   {
-   "sign": "Fecioară",
-   "msg": "Perfecțiune în lucruri"
-  },
-  {
-   "sign": "Balanță",
-   "msg": "Echilibru în toate"
-  },
-  {
-   "sign": "Vărsător",
-   "msg": "Gândire unică"
-  },
-  {
-   "sign": "Rac",
-   "msg": "Emoții profunde"
-  },
-  {
-   "sign": "Săgetător",
-   "msg": "Filozofie de viață"
+   "sign": "Pești",
+   "msg": "Lume interioară bogată"
   }
  ]
 }
