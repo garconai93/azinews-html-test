@@ -1,53 +1,53 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "items": [
-  {
-   "sign": "Balanță",
-   "msg": "Frumusețe și artă"
-  },
   {
    "sign": "Vărsător",
    "msg": "Viitor luminos"
   },
   {
-   "sign": "Fecioară",
-   "msg": "Sănătate și bunăstare"
+   "sign": "Pești",
+   "msg": "Creativitate artistică"
+  },
+  {
+   "sign": "Leu",
+   "msg": "Atenție din partea celorlalți"
+  },
+  {
+   "sign": "Capricorn",
+   "msg": "Țintește sus"
   },
   {
    "sign": "Taur",
-   "msg": "Zi de relaxare și reflecție"
+   "msg": "Progrese în carieră"
+  },
+  {
+   "sign": "Gemeni",
+   "msg": "Flexibilitate și adaptabilitate"
+  },
+  {
+   "sign": "Săgetător",
+   "msg": "Aventură și explorare"
+  },
+  {
+   "sign": "Balanță",
+   "msg": "Relații armonioase"
   },
   {
    "sign": "Rac",
    "msg": "Emoții profunde"
   },
   {
-   "sign": "Gemeni",
-   "msg": "Noi cunoștințe valoroase"
-  },
-  {
-   "sign": "Capricorn",
-   "msg": "Succes garantat"
-  },
-  {
-   "sign": "Leu",
-   "msg": "Strălucești în orice situație"
-  },
-  {
-   "sign": "Săgetător",
-   "msg": "Optimism exploziv"
-  },
-  {
    "sign": "Berbec",
-   "msg": "Momente favorabile în relații"
+   "msg": "Succes în proiectele personale"
   },
   {
    "sign": "Scorpion",
-   "msg": "Intensitate emoțională"
+   "msg": "Descoperiri importante"
   },
   {
-   "sign": "Pești",
-   "msg": "Lume interioară bogată"
+   "sign": "Fecioară",
+   "msg": "Sănătate și bunăstare"
   }
  ]
 }
