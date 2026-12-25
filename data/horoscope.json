@@ -1,53 +1,53 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "items": [
-  {
-   "sign": "Vărsător",
-   "msg": "Viitor luminos"
-  },
-  {
-   "sign": "Pești",
-   "msg": "Creativitate artistică"
-  },
-  {
-   "sign": "Leu",
-   "msg": "Atenție din partea celorlalți"
-  },
-  {
-   "sign": "Capricorn",
-   "msg": "Țintește sus"
-  },
-  {
-   "sign": "Taur",
-   "msg": "Progrese în carieră"
-  },
-  {
-   "sign": "Gemeni",
-   "msg": "Flexibilitate și adaptabilitate"
-  },
   {
    "sign": "Săgetător",
    "msg": "Aventură și explorare"
   },
   {
-   "sign": "Balanță",
-   "msg": "Relații armonioase"
+   "sign": "Capricorn",
+   "msg": "Obiective clare"
+  },
+  {
+   "sign": "Gemeni",
+   "msg": "Inspirație creativă"
   },
   {
    "sign": "Rac",
-   "msg": "Emoții profunde"
+   "msg": "Protecție și siguranță"
+  },
+  {
+   "sign": "Balanță",
+   "msg": "Diplomație excelentă"
+  },
+  {
+   "sign": "Vărsător",
+   "msg": "Inovație și originalitate"
   },
   {
    "sign": "Berbec",
-   "msg": "Succes în proiectele personale"
+   "msg": "Energie maximă, profită de ea"
+  },
+  {
+   "sign": "Leu",
+   "msg": "Creativitate debordantă"
   },
   {
    "sign": "Scorpion",
-   "msg": "Descoperiri importante"
+   "msg": "Intensitate emoțională"
   },
   {
    "sign": "Fecioară",
-   "msg": "Sănătate și bunăstare"
+   "msg": "Perfecțiune în lucruri"
+  },
+  {
+   "sign": "Taur",
+   "msg": "Stabilitate financiară"
+  },
+  {
+   "sign": "Pești",
+   "msg": "Intuiție spirituală"
   }
  ]
 }
