@@ -1,53 +1,53 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "items": [
   {
-   "sign": "Săgetător",
-   "msg": "Aventură și explorare"
+   "sign": "Pești",
+   "msg": "Intuiție spirituală"
+  },
+  {
+   "sign": "Fecioară",
+   "msg": "Organizare impecabilă"
   },
   {
    "sign": "Capricorn",
-   "msg": "Obiective clare"
+   "msg": "Disciplină de fier"
   },
   {
-   "sign": "Gemeni",
-   "msg": "Inspirație creativă"
+   "sign": "Leu",
+   "msg": "Succes în afaceri"
+  },
+  {
+   "sign": "Scorpion",
+   "msg": "Putere și determinare"
+  },
+  {
+   "sign": "Săgetător",
+   "msg": "Optimism exploziv"
+  },
+  {
+   "sign": "Taur",
+   "msg": "Conexiuni emoționale puternice"
   },
   {
    "sign": "Rac",
    "msg": "Protecție și siguranță"
   },
   {
+   "sign": "Berbec",
+   "msg": "Oportunități profesionale"
+  },
+  {
    "sign": "Balanță",
-   "msg": "Diplomație excelentă"
+   "msg": "Echilibru în toate"
   },
   {
    "sign": "Vărsător",
-   "msg": "Inovație și originalitate"
+   "msg": "Gândire unică"
   },
   {
-   "sign": "Berbec",
-   "msg": "Energie maximă, profită de ea"
-  },
-  {
-   "sign": "Leu",
-   "msg": "Creativitate debordantă"
-  },
-  {
-   "sign": "Scorpion",
-   "msg": "Intensitate emoțională"
-  },
-  {
-   "sign": "Fecioară",
-   "msg": "Perfecțiune în lucruri"
-  },
-  {
-   "sign": "Taur",
-   "msg": "Stabilitate financiară"
-  },
-  {
-   "sign": "Pești",
-   "msg": "Intuiție spirituală"
+   "sign": "Gemeni",
+   "msg": "Inspirație creativă"
   }
  ]
 }
