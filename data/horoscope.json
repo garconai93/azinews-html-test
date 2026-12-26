@@ -1,53 +1,53 @@
 {
- "date": "2026-12-26",
+ "date": "2026-12-27",
  "items": [
   {
-   "sign": "Pești",
-   "msg": "Intuiție spirituală"
+   "sign": "Săgetător",
+   "msg": "Călătorii benefice"
+  },
+  {
+   "sign": "Berbec",
+   "msg": "Succes în proiectele personale"
   },
   {
    "sign": "Fecioară",
-   "msg": "Organizare impecabilă"
-  },
-  {
-   "sign": "Capricorn",
-   "msg": "Disciplină de fier"
-  },
-  {
-   "sign": "Leu",
-   "msg": "Succes în afaceri"
+   "msg": "Perfecțiune în lucruri"
   },
   {
    "sign": "Scorpion",
    "msg": "Putere și determinare"
   },
   {
-   "sign": "Săgetător",
-   "msg": "Optimism exploziv"
+   "sign": "Capricorn",
+   "msg": "Obiective clare"
   },
   {
-   "sign": "Taur",
-   "msg": "Conexiuni emoționale puternice"
+   "sign": "Balanță",
+   "msg": "Justiție și fair-play"
   },
   {
    "sign": "Rac",
    "msg": "Protecție și siguranță"
   },
   {
-   "sign": "Berbec",
-   "msg": "Oportunități profesionale"
+   "sign": "Taur",
+   "msg": "Armonie în familie"
   },
   {
-   "sign": "Balanță",
-   "msg": "Echilibru în toate"
+   "sign": "Gemeni",
+   "msg": "Zi dinamică și interesantă"
   },
   {
    "sign": "Vărsător",
    "msg": "Gândire unică"
   },
   {
-   "sign": "Gemeni",
-   "msg": "Inspirație creativă"
+   "sign": "Pești",
+   "msg": "Visatori romantici"
+  },
+  {
+   "sign": "Leu",
+   "msg": "Leadership natural"
   }
  ]
 }
