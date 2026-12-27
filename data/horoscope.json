@@ -1,6 +1,22 @@
 {
- "date": "2026-12-27",
+ "date": "2026-12-28",
  "items": [
+  {
+   "sign": "Gemeni",
+   "msg": "Noi cunoștințe valoroase"
+  },
+  {
+   "sign": "Capricorn",
+   "msg": "Succes garantat"
+  },
+  {
+   "sign": "Fecioară",
+   "msg": "Sănătate și bunăstare"
+  },
+  {
+   "sign": "Leu",
+   "msg": "Atenție din partea celorlalți"
+  },
   {
    "sign": "Săgetător",
    "msg": "Călătorii benefice"
@@ -10,44 +26,28 @@
    "msg": "Succes în proiectele personale"
   },
   {
-   "sign": "Fecioară",
-   "msg": "Perfecțiune în lucruri"
+   "sign": "Rac",
+   "msg": "Sentimente reciproce"
   },
   {
    "sign": "Scorpion",
    "msg": "Putere și determinare"
   },
   {
-   "sign": "Capricorn",
-   "msg": "Obiective clare"
-  },
-  {
    "sign": "Balanță",
-   "msg": "Justiție și fair-play"
-  },
-  {
-   "sign": "Rac",
-   "msg": "Protecție și siguranță"
-  },
-  {
-   "sign": "Taur",
-   "msg": "Armonie în familie"
-  },
-  {
-   "sign": "Gemeni",
-   "msg": "Zi dinamică și interesantă"
-  },
-  {
-   "sign": "Vărsător",
-   "msg": "Gândire unică"
+   "msg": "Relații armonioase"
   },
   {
    "sign": "Pești",
    "msg": "Visatori romantici"
   },
   {
-   "sign": "Leu",
-   "msg": "Leadership natural"
+   "sign": "Taur",
+   "msg": "Progrese în carieră"
+  },
+  {
+   "sign": "Vărsător",
+   "msg": "Viitor luminos"
   }
  ]
 }
