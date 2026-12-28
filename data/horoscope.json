@@ -1,53 +1,53 @@
 {
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "items": [
   {
-   "sign": "Gemeni",
-   "msg": "Noi cunoștințe valoroase"
-  },
-  {
-   "sign": "Capricorn",
-   "msg": "Succes garantat"
-  },
-  {
    "sign": "Fecioară",
-   "msg": "Sănătate și bunăstare"
+   "msg": "Perfecțiune în lucruri"
   },
   {
-   "sign": "Leu",
-   "msg": "Atenție din partea celorlalți"
+   "sign": "Taur",
+   "msg": "Stabilitate financiară"
+  },
+  {
+   "sign": "Scorpion",
+   "msg": "Transformări pozitive"
+  },
+  {
+   "sign": "Vărsător",
+   "msg": "Schimbări benefice"
   },
   {
    "sign": "Săgetător",
-   "msg": "Călătorii benefice"
-  },
-  {
-   "sign": "Berbec",
-   "msg": "Succes în proiectele personale"
+   "msg": "Filozofie de viață"
   },
   {
    "sign": "Rac",
    "msg": "Sentimente reciproce"
   },
   {
-   "sign": "Scorpion",
-   "msg": "Putere și determinare"
-  },
-  {
-   "sign": "Balanță",
-   "msg": "Relații armonioase"
+   "sign": "Capricorn",
+   "msg": "Responsabilitate și disciplină"
   },
   {
    "sign": "Pești",
-   "msg": "Visatori romantici"
+   "msg": "Intuiție spirituală"
   },
   {
-   "sign": "Taur",
-   "msg": "Progrese în carieră"
+   "sign": "Leu",
+   "msg": "Creativitate debordantă"
   },
   {
-   "sign": "Vărsător",
-   "msg": "Viitor luminos"
+   "sign": "Balanță",
+   "msg": "Frumusețe și artă"
+  },
+  {
+   "sign": "Gemeni",
+   "msg": "Flexibilitate și adaptabilitate"
+  },
+  {
+   "sign": "Berbec",
+   "msg": "Zi perfectă pentru inițiative noi"
   }
  ]
 }
