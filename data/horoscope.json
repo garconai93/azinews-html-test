@@ -1,45 +1,21 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "items": [
   {
-   "sign": "Săgetător",
-   "msg": "Aventură și explorare"
-  },
-  {
-   "sign": "Capricorn",
-   "msg": "Obiective clare"
-  },
-  {
-   "sign": "Balanță",
-   "msg": "Justiție și fair-play"
-  },
-  {
-   "sign": "Taur",
-   "msg": "Progrese în carieră"
+   "sign": "Gemeni",
+   "msg": "Comunicare excelentă"
   },
   {
    "sign": "Fecioară",
-   "msg": "Perfecțiune în lucruri"
-  },
-  {
-   "sign": "Gemeni",
-   "msg": "Zi dinamică și interesantă"
-  },
-  {
-   "sign": "Berbec",
-   "msg": "Energie maximă, profită de ea"
+   "msg": "Organizare impecabilă"
   },
   {
    "sign": "Pești",
-   "msg": "Visatori romantici"
+   "msg": "Compasiune profundă"
   },
   {
-   "sign": "Vărsător",
-   "msg": "Comunitate și prietenie"
-  },
-  {
-   "sign": "Scorpion",
-   "msg": "Descoperiri importante"
+   "sign": "Taur",
+   "msg": "Armonie în familie"
   },
   {
    "sign": "Rac",
@@ -48,6 +24,30 @@
   {
    "sign": "Leu",
    "msg": "Atenție din partea celorlalți"
+  },
+  {
+   "sign": "Săgetător",
+   "msg": "Călătorii benefice"
+  },
+  {
+   "sign": "Capricorn",
+   "msg": "Disciplină de fier"
+  },
+  {
+   "sign": "Balanță",
+   "msg": "Diplomație excelentă"
+  },
+  {
+   "sign": "Vărsător",
+   "msg": "Inovație și originalitate"
+  },
+  {
+   "sign": "Scorpion",
+   "msg": "Transformări pozitive"
+  },
+  {
+   "sign": "Berbec",
+   "msg": "Momente favorabile în relații"
   }
  ]
 }
