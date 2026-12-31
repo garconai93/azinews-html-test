@@ -1,53 +1,53 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "items": [
   {
+   "sign": "Vărsător",
+   "msg": "Gândire unică"
+  },
+  {
+   "sign": "Balanță",
+   "msg": "Justiție și fair-play"
+  },
+  {
    "sign": "Gemeni",
-   "msg": "Comunicare excelentă"
-  },
-  {
-   "sign": "Fecioară",
-   "msg": "Organizare impecabilă"
-  },
-  {
-   "sign": "Pești",
-   "msg": "Compasiune profundă"
+   "msg": "Noi cunoștințe valoroase"
   },
   {
    "sign": "Taur",
    "msg": "Armonie în familie"
   },
   {
-   "sign": "Rac",
-   "msg": "Timp prețios cu familia"
-  },
-  {
    "sign": "Leu",
-   "msg": "Atenție din partea celorlalți"
+   "msg": "Strălucești în orice situație"
   },
   {
-   "sign": "Săgetător",
-   "msg": "Călătorii benefice"
-  },
-  {
-   "sign": "Capricorn",
-   "msg": "Disciplină de fier"
-  },
-  {
-   "sign": "Balanță",
-   "msg": "Diplomație excelentă"
-  },
-  {
-   "sign": "Vărsător",
-   "msg": "Inovație și originalitate"
-  },
-  {
-   "sign": "Scorpion",
-   "msg": "Transformări pozitive"
+   "sign": "Pești",
+   "msg": "Intuiție spirituală"
   },
   {
    "sign": "Berbec",
    "msg": "Momente favorabile în relații"
+  },
+  {
+   "sign": "Scorpion",
+   "msg": "Intensitate emoțională"
+  },
+  {
+   "sign": "Fecioară",
+   "msg": "Perfecțiune în lucruri"
+  },
+  {
+   "sign": "Săgetător",
+   "msg": "Aventură și explorare"
+  },
+  {
+   "sign": "Rac",
+   "msg": "Intuiție puternică"
+  },
+  {
+   "sign": "Capricorn",
+   "msg": "Țintește sus"
   }
  ]
 }
