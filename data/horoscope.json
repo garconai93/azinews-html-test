@@ -1,53 +1,53 @@
 {
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "items": [
   {
-   "sign": "Vărsător",
-   "msg": "Gândire unică"
-  },
-  {
-   "sign": "Balanță",
-   "msg": "Justiție și fair-play"
-  },
-  {
-   "sign": "Gemeni",
-   "msg": "Noi cunoștințe valoroase"
-  },
-  {
-   "sign": "Taur",
-   "msg": "Armonie în familie"
-  },
-  {
-   "sign": "Leu",
-   "msg": "Strălucești în orice situație"
-  },
-  {
-   "sign": "Pești",
-   "msg": "Intuiție spirituală"
-  },
-  {
-   "sign": "Berbec",
-   "msg": "Momente favorabile în relații"
+   "sign": "Săgetător",
+   "msg": "Călătorii benefice"
   },
   {
    "sign": "Scorpion",
    "msg": "Intensitate emoțională"
   },
   {
-   "sign": "Fecioară",
-   "msg": "Perfecțiune în lucruri"
+   "sign": "Pești",
+   "msg": "Lume interioară bogată"
   },
   {
-   "sign": "Săgetător",
-   "msg": "Aventură și explorare"
+   "sign": "Capricorn",
+   "msg": "Responsabilitate și disciplină"
   },
   {
    "sign": "Rac",
    "msg": "Intuiție puternică"
   },
   {
-   "sign": "Capricorn",
-   "msg": "Țintește sus"
+   "sign": "Vărsător",
+   "msg": "Schimbări benefice"
+  },
+  {
+   "sign": "Gemeni",
+   "msg": "Noi cunoștințe valoroase"
+  },
+  {
+   "sign": "Leu",
+   "msg": "Succes în afaceri"
+  },
+  {
+   "sign": "Berbec",
+   "msg": "Zi perfectă pentru inițiative noi"
+  },
+  {
+   "sign": "Balanță",
+   "msg": "Relații armonioase"
+  },
+  {
+   "sign": "Fecioară",
+   "msg": "Organizare impecabilă"
+  },
+  {
+   "sign": "Taur",
+   "msg": "Progrese în carieră"
   }
  ]
 }
